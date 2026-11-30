@@ -1,0 +1,13 @@
+# Executaveis compilados
+*.exe
+
+# Arquivos objeto
+*.o
+*.obj
+
+# Arquivos temporarios
+*.tmp
+*.log
+
+# Arquivos temporarios do editor
+*.bak

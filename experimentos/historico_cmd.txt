@@ -1,0 +1,40 @@
+gcc --version
+C:\Users\Isabela\processamento-multithread-neumar>
+dir
+cd C:\Users\Isabela\processamento-multithread-neumar
+dir src
+gcc src\processador_sequencial.c -o processador_sequencial.exe
+dir
+processador_sequencial.exe imagens\mapa-municipios-minas-gerais.jpg resultados\mapa-cinza.jpg
+notepad src\processador_multithread.c
+gcc src\processador_multithread.c -o processador_multithread.exe -pthread
+dir
+processador_multithread.exe imagens\mapa-municipios-minas-gerais.jpg resultados\mapa-cinza-2threads.jpg 2
+notepad src\processador_sequencial.c
+gcc src\processador_sequencial.c -o processador_sequencial.exe
+processador_sequencial.exe imagens\mapa-municipios-minas-gerais.jpg resultados\mapa-cinza-sequencial-novo.jpg
+processador_multithread.exe imagens\mapa-municipios-minas-gerais.jpg resultados\mapa-cinza-2threads-novo.jpg 2
+processador_sequencial.exe imagens\mapa-municipios-minas-gerais.jpg resultados\teste-sequencial.jpg
+processador_multithread.exe imagens\mapa-municipios-minas-gerais.jpg resultados\teste-2threads.jpg 2
+processador_multithread.exe imagens\mapa-municipios-minas-gerais.jpg resultados\teste-4threads.jpg 4
+processador_multithread.exe imagens\mapa-municipios-minas-gerais.jpg resultados\teste-8threads.jpg 8
+processador_multithread.exe imagens\mapa-municipios-minas-gerais.jpg resultados\teste-16threads.jpg 16
+processador_multithread.exe imagens\mapa-municipios-minas-gerais.jpg resultados\teste-1thread-multithread.jpg 1
+src/redimensionar_imagem.c
+notepad src\redimensionar_imagem.c
+gcc src\redimensionar_imagem.c -o redimensionar_imagem.exe
+redimensionar_imagem.exe imagens\mapa-municipios-minas-gerais.jpg imagens\mapa-800x662.jpg 800 662
+redimensionar_imagem.exe imagens\mapa-municipios-minas-gerais.jpg imagens\mapa-3200x2648.jpg 3200 2648
+processador_sequencial.exe imagens\mapa-800x662.jpg resultados\sequencial-800x662.jpg
+processador_multithread.exe imagens\mapa-800x662.jpg resultados\multithread-800x662-2threads.jpg 2
+j
+processador_multithread.exe imagens\mapa-800x662.jpg resultados\multithread-800x662-2threads.jpg 2
+processador_multithread.exe imagens\mapa-800x662.jpg resultados\multithread-800x662-4threads.jpg 4
+processador_multithread.exe imagens\mapa-800x662.jpg resultados\multithread-800x662-8threads.jpg 8
+processador_multithread.exe imagens\mapa-800x662.jpg resultados\multithread-800x662-16threads.jpg 16
+processador_sequencial.exe imagens\mapa-3200x2648.jpg resultados\sequencial-3200x2648.jpg
+processador_multithread.exe imagens\mapa-3200x2648.jpg resultados\multithread-3200x2648-2threads.jpg 2
+processador_multithread.exe imagens\mapa-3200x2648.jpg resultados\multithread-3200x2648-4threads.jpg 4
+processador_multithread.exe imagens\mapa-3200x2648.jpg resultados\multithread-3200x2648-8threads.jpg 8
+processador_multithread.exe imagens\mapa-3200x2648.jpg resultados\multithread-3200x2648-16threads.jpg 16
+doskey /history > experimentos\historico_cmd.txt
