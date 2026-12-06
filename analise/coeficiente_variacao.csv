@@ -1,0 +1,17 @@
+"imagem";"metodo";"threads";"tempo_medio_s";"desvio_padrao_s";"coeficiente_variacao"
+"grande";"multithread";16;0,031672;0,00282165864342234;8,91
+"grande";"multithread";2;0,03891;0,00496107906609036;12,75
+"grande";"multithread";4;0,030196;0,00111083572142779;3,68
+"grande";"multithread";8;0,029983;0,000137729807957464;0,46
+"grande";"sequencial";0;0,0627674;0,00897290453532188;14,3
+"original";"multithread";1;0,0162024;0,000213606647836625;1,32
+"original";"multithread";16;0,0084298;0,000577983736795422;6,86
+"original";"multithread";2;0,0090594;0,000218187534016038;2,41
+"original";"multithread";4;0,0081396;0,000407758874826778;5,01
+"original";"multithread";8;0,0085516;0,000717816341413317;8,39
+"original";"sequencial";0;0,0144016;7,44667711130271e-05;0,52
+"pequena";"multithread";16;0,006795;0,00866142831754671;127,47
+"pequena";"multithread";2;0,0030698;0,000589232721426772;19,19
+"pequena";"multithread";4;0,0033344;0,00168405472001357;50,51
+"pequena";"multithread";8;0,002927;0,000354978168342787;12,13
+"pequena";"sequencial";0;0,0037828;0,000131019845824974;3,46

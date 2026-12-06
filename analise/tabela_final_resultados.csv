@@ -1,0 +1,4 @@
+"Imagem";"Resolucao";"Threads";"Tempo_medio_s";"Speedup";"Reducao_percentual"
+"grande";"3200x2648";8;0,029983;2,09;52,23
+"original";"1600x1324";4;0,00814;1,77;43,48
+"pequena";"800x662";8;0,002927;1,29;22,62

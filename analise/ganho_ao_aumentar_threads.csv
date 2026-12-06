@@ -1,0 +1,11 @@
+"imagem";"threads_anterior";"threads_atual";"tempo_anterior_s";"tempo_atual_s";"ganho_perda_percentual"
+"grande";2;4;0,03891;0,030196;22,4
+"grande";4;8;0,030196;0,029983;0,71
+"grande";8;16;0,029983;0,031672;-5,63
+"original";1;2;0,016202;0,009059;44,09
+"original";2;4;0,009059;0,00814;10,15
+"original";4;8;0,00814;0,008552;-5,06
+"original";8;16;0,008552;0,00843;1,42
+"pequena";2;4;0,00307;0,003334;-8,62
+"pequena";4;8;0,003334;0,002927;12,22
+"pequena";8;16;0,002927;0,006795;-132,15
