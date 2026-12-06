@@ -1,3 +1,4 @@
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <pthread.h>
@@ -136,7 +137,7 @@ int main(int argc, char *argv[]) {
         printf("Imagem convertida com sucesso!\n");
         printf("Dimensoes: %d x %d\n", largura, altura);
         printf("Threads utilizadas: %d\n", numero_threads);
-        printf("Tempo de processamento: %.6f segundos\n", tempo);
+        printf("Tempo de processamento: %.6f ms\n", tempo * 1000.0);
     }
 
     free(threads);

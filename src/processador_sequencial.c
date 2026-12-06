@@ -1,3 +1,4 @@
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <windows.h>
@@ -28,7 +29,7 @@ int main(int argc, char *argv[]) {
     // Como carregamos a imagem com 3 canais, teremos RGB
     canais = 3;
 
-    // Aloca memoria para a imagem em escala de cinza
+    // Aloca memória para a imagem em escala de cinza
     unsigned char *imagem_cinza = malloc(largura * altura * canais);
 
     if (imagem_cinza == NULL) {
@@ -37,10 +38,10 @@ int main(int argc, char *argv[]) {
         return 1;
     }
 
-LARGE_INTEGER frequencia, inicio, fim;
+    LARGE_INTEGER frequencia, inicio, fim;
 
-QueryPerformanceFrequency(&frequencia);
-QueryPerformanceCounter(&inicio);
+    QueryPerformanceFrequency(&frequencia);
+    QueryPerformanceCounter(&inicio);
 
     // Processamento sequencial
     for (int i = 0; i < largura * altura; i++) {
@@ -60,10 +61,10 @@ QueryPerformanceCounter(&inicio);
         imagem_cinza[i * 3 + 2] = cinza;
     }
 
-   QueryPerformanceCounter(&fim);
+    QueryPerformanceCounter(&fim);
 
-double tempo = (double)(fim.QuadPart - inicio.QuadPart)
-               / frequencia.QuadPart;
+    double tempo = (double)(fim.QuadPart - inicio.QuadPart)
+                   / frequencia.QuadPart;
 
     // Salva a imagem resultante
     if (!stbi_write_jpg(argv[2], largura, altura, 3, imagem_cinza, 100)) {
@@ -71,7 +72,7 @@ double tempo = (double)(fim.QuadPart - inicio.QuadPart)
     } else {
         printf("Imagem convertida com sucesso!\n");
         printf("Dimensoes: %d x %d\n", largura, altura);
-        printf("Tempo de processamento: %.6f segundos\n", tempo);
+        printf("Tempo de processamento: %.6f ms\n", tempo * 1000.0);
     }
 
     // Libera memoria
