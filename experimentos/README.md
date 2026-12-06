@@ -1,3 +1,4 @@
+
 # Experimentos de processamento de imagens
 
 ## Objetivo
@@ -26,7 +27,7 @@ Para cada resolução, foram realizadas execuções com:
 - Multithread com 8 threads;
 - Multithread com 16 threads.
 
-Adicionalmente, foi realizado um experimento com 1 thread na implementação multithread, utilizando a imagem original, para observar o desempenho dessa implementação mesmo sem divisão do trabalho entre múltiplas threads.
+Adicionalmente, foi realizado um experimento com 1 thread na implementação multithread, utilizando a imagem original, para observar o desempenho dessa implementação sem divisão do trabalho entre múltiplas threads.
 
 ## Repetições
 
@@ -60,17 +61,17 @@ Uma série anterior de cinco execuções com 16 threads para a imagem grande foi
 
 ## Métricas de análise
 
-Os resultados serão analisados por meio das seguintes métricas:
+Os resultados são analisados por meio das seguintes métricas:
 
 ### Tempo médio
 
-A média aritmética dos cinco tempos registrados para cada configuração.
+Média aritmética dos cinco tempos registrados para cada configuração.
 
 ### Speedup
 
 Compara o tempo sequencial com o tempo da execução multithread:
 
-Speedup = Tempo sequencial / Tempo multithread
+`Speedup = Tempo sequencial / Tempo multithread`
 
 Valores maiores que 1 indicam que a execução multithread foi mais rápida que a sequencial.
 
@@ -78,7 +79,7 @@ Valores maiores que 1 indicam que a execução multithread foi mais rápida que 
 
 Calculada em relação ao tempo sequencial:
 
-Redução (%) = [(Tempo sequencial - Tempo multithread) / Tempo sequencial] × 100
+`Redução (%) = [(Tempo sequencial - Tempo multithread) / Tempo sequencial] × 100`
 
 Valores positivos representam redução no tempo de processamento. Valores negativos indicam que a execução multithread foi mais lenta que a sequencial.
 
@@ -90,7 +91,9 @@ Na implementação multithread, a medição contempla o processamento, incluindo
 
 Essa diferença deve ser considerada na interpretação e comparação dos resultados, principalmente nas imagens de menor resolução, nas quais a sobrecarga de gerenciamento de threads pode representar uma parcela maior do tempo total.
 
+Os programas exibem o tempo de execução em milissegundos, enquanto os dados brutos dos experimentos permanecem registrados em segundos no arquivo CSV.
+
 ## Arquivos
 
 - `resultados_brutos.csv`: tempos individuais de todas as execuções consideradas na análise.
-- `historico_cmd.txt`: histórico dos comandos executados no CMD durante o desenvolvimento e experimentação.
+- `historico_cmd.txt`: histórico dos comandos executados no CMD durante o desenvolvimento e a experimentação.
